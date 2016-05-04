@@ -15,27 +15,27 @@ The XML declaration provides a parser with the required information about the ke
 * XML encoding: refers to the character encoding used in the document (e.g. UTF-8, UTF-16 etc.)
 * Standalone attribute of the declaration can take two values, namely 'yes' if the XML document does not depend on any external resource and 'no', if the XML document relies on external resources. Please note that the default value of 'standalone' is 'no'
 
-XML Tags
+**XML Tags**
 
 To explan the XML tags, elements and attributes, we will make use of the following XML example:
 
-<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+`<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
 <Cities>
  <City>
-  <Name>Salzburg</Name>
- </City>
-</Cities>
+ <Name>Salzburg</Name>
+</City>
+</Cities>`
 
 There are three types of tags:
-* **start tag**: <Cities>, <City> and <Name> are start tags
-* **end tag**: </Cities>, </City> and </Name> are end tags
+* **start tag**: `<Cities>, <City> and <Name>` are start tags
+* **end tag**: `</Cities>, </City> and </Name>` are end tags
 * **content** : Salzburg is the content of the <City> tag
-* **empty tag**: if an XML element (the element defined by the start and end tag) does not contain any content, then we deal with a so called empty tag. Please note that there are two ways for representing an empty element: either <City></City> or <City />
+* **empty tag**: if an XML element (the element defined by the start and end tag) does not contain any content, then we deal with a so called empty tag. Please note that there are two ways for representing an empty element: either `<City></City> or <City />`
 
 When defining XML tags, the following rules have to be considers:
 
-* **tags are case-sensitive**: for example the <City>Salzburg</City> element is correctly defined, whereas <City>Salzburg</city> is not corrctly defined 
-* **XML tags have to closed in the proper order**: in the example provided above, the <City> element has to be closed before closing the <Cities> element
+* **tags are case-sensitive**: for example the `<City>Salzburg</City>` element is correctly defined, whereas `<City>Salzburg</city>`is not corrctly defined 
+* **XML tags have to be closed in the proper order**: in the example provided above, the <City> element has to be closed before closing the <Cities> element
 
 **XML Elements**
 

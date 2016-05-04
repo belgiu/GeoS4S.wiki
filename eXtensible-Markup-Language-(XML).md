@@ -39,7 +39,7 @@ When defining XML tags, the following rules have to be considers:
 
 **XML Elements**
 
-The XMl elements have a name and can also contains attributes used to define the properties of an element. Coming back to our previous XML example, we can define one attribute for the existing elements:
+The XMl elements have a name and can also contains attributes used to define the properties of an element. Coming back to our previous XML example, we can define the attribute  "name" with the value "european cities" for the `<Citx>` element
 
 `<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
 <Cities>
@@ -47,7 +47,6 @@ The XMl elements have a name and can also contains attributes used to define the
  <Name>Vienna</Name>
 </City>
 </Cities>`
-
 
  If more than one attribute is defined for an XML element, then the attributes are separated by white spaces.
 

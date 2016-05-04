@@ -35,7 +35,7 @@ There are three types of tags:
 When defining XML tags, the following rules have to be considers:
 
 * **tags are case-sensitive**: for example the <City>Salzburg</City> element is correctly defined, whereas <City>Salzburg</city> is not corrctly defined 
-* ** XML tags have to closed in the proper order**: in the example provided above, the <City> element has to be closed before closing the <Cities> element
+* **XML tags have to closed in the proper order**: in the example provided above, the <City> element has to be closed before closing the <Cities> element
 
 **XML Elements**
 

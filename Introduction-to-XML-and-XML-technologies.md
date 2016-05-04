@@ -19,12 +19,12 @@ The XML declaration provides a parser with the required information about the ke
 
 To explan the XML tags, elements and attributes, we will make use of the following XML example:
 
-`<?xml version="1.0" encoding="UTF-8" standalone="no" ?>`
-`<Cities>`
- `<City>`
- `<Name>Vienna</Name>`
-`</City>`
-</Cities>`
+`> <?xml version="1.0" encoding="UTF-8" standalone="no" ?>`
+`> <Cities>`
+`>  <City>`
+`>  <Name>Vienna</Name>`
+`> </City>`
+`> </Cities>`
 
 There are three types of tags:
 * **start tag**: `<Cities>, <City> and <Name>` are start tags

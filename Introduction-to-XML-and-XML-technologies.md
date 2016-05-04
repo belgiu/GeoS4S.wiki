@@ -64,7 +64,7 @@ As we have already discussed about rules which applies to tags, it is important 
 **XML Comments**
 The XML comments have the following syntax:`<!-------Your comment----->`
 
-**XML Namespace
+**XML Namespace**
 
 A namespaced is defined using a reserved attribute, namely the `"xmlns"` followed by the namespace prefix such as `xmlns:geos4s`. By defining this prefix, all XML elements have to start using this prefix: e.g. `<geos4s:City>`. As you already knwow, an attribute consists of a name and the value of that attribute. Therefore, the `xmlns:geos4s` attribute is followed by a user defined value, which in this particular case is an Unique Resource Identifier (URL) used to uniquely identify the XML document: e.g. `xmlns:geos4s="www.geos4s.com/xml/tutorial"`. Going back to our XML example, we can add this namespace and change the whole XML document accordingly:
 

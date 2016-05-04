@@ -27,8 +27,8 @@ To explan the XML tags, elements and attributes, we will make use of the followi
 </Cities>
 
 There are three types of tags:
-* **start tag**: <Cities>, <City> and <Name> are start tags
-* **end tag**: </Cities>, </City> and </Name> are end tags
+* **start tag**: '<Cities>', '<City>' and '<Name>' are start tags
+* **end tag**: '</Cities>', '</City>' and '</Name>' are end tags
 * **content** : Salzburg is the content of the <City> tag
 * **empty tag**: if an XML element (the element defined by the start and end tag) does not contain any content, then we deal with a so called empty tag. Please note that there are two ways for representing an empty element: either <City></City> or <City />
 

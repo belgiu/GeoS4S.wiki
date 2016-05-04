@@ -5,7 +5,7 @@ eXtensible Markup Language
 XML in a markup language used to store, transport and exchange data between organizations and systems. The main characteristics of this markup lanaguage are:
 * it is extensible: the users can define their own tags
 * it is a standard defined by the World Wide Web Consortium (W3C)
-* it is used to transport the data, not to vizualize it
+* it is used to transport the data, not to vizualize them
 
 **XML Declaration**
 
@@ -27,7 +27,15 @@ To explan the XML tags, elements and attributes, we will make use of the followi
 </Cities>
 
 There are three types of tags:
-* starting tag
+* **start tag**: <Cities>, <City> and <Name> are start tags
+* **end tag**: </Cities>, </City> and </Name> are end tags
+* **content** : Salzburg is the content of the <City> tag
+* **empty tag**: if an XML element (the element defined by the start and end tag) does not contain any content, then we deal with a so called empty tag. Please note that there are two ways for representing an empty element: either <City></City> or <City />
+
+When defining XML tags, the following rules have to be considers:
+
+* **tags are case-sensitive**: for example the <City>Salzburg</City> element is correctly defined, whereas <City>Salzburg</city> is not corrctly defined 
+* ** XML tags have to closed in the proper order**: in the example provided above, the <City> element has to be closed before closing the <Cities> element
 
 **XML Elements**
 

@@ -48,6 +48,7 @@ The XMl elements have a name and can also contains attributes used to define the
 </City>
 </Cities>`
 
+
  If more than one attribute is defined for an XML element, then the attributes are separated by white spaces.
 
 **XML Attributes**
